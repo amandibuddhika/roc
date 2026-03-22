@@ -1,0 +1,18 @@
+<?php defined( 'ABSPATH' ) || exit;
+
+$args_show = array(
+	'show_date' 	=> isset( $args['show_date'] ) ? $args['show_date'] : '',
+	'show_title' 	=> isset( $args['show_title'] ) ? $args['show_title'] : '',
+	'show_time' 	=> isset( $args['show_time'] ) ? $args['show_time'] : '',
+	'show_location' => isset( $args['show_venue'] ) ? $args['show_venue'] : '',
+);
+
+$events = ovaev_get_events_elements( $args );
+
+?>
+
+<div class="ovaev-event-element version_1 ovaev_list">
+	<?php if ( $events->have_posts() ) : while( $events->have_posts() ) : $events->the_post();
+		echo ovaev_get_template( 'event-list3-content.php', $args_show );
+	endwhile; endif; wp_reset_postdata(); ?>
+</div>

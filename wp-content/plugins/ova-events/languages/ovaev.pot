@@ -1,0 +1,1831 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ovatheme Events\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-12-10 09:30+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.14; wp-6.7.1\n"
+"X-Domain: ovaev"
+
+#: elementor/widgets/ova_events_list.php:197
+msgid "  Day Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_list2.php:203
+msgid "  Title Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_list2.php:214
+msgid "  Title Color Hover"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:232
+#: elementor/widgets/ovaev-events-cat.php:545
+#: elementor/widgets/ova_events_grid2.php:197
+#: elementor/widgets/ova_events_list2.php:192
+msgid " Background Day Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_list.php:186
+msgid " Background Heading Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_pro.php:184
+#: elementor/widgets/ova_events_list2.php:180
+msgid " Day Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_list.php:167
+msgid " Heading Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_pro.php:195
+msgid " Month Color"
+msgstr ""
+
+#: templates/elementor/__content_list2.php:50
+#: templates/elementor/__content_list.php:73
+#, php-format
+msgid "%s - %s"
+msgstr ""
+
+#: templates/elementor/__content_list.php:66
+#, php-format
+msgid "%s @ %s"
+msgstr ""
+
+#: templates/elementor/__content_list.php:62
+#, php-format
+msgid "%s @ %s - %s"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-contact.php:33
+msgid "0123456789"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:812
+#: admin/class-ovaev-admin-settings.php:813
+msgid "12 hour"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:811
+msgid "24 hour"
+msgstr ""
+
+#: inc/ovaev-core-functions.php:180
+msgid "</ul></div>"
+msgstr ""
+
+#: inc/ovaev-core-functions.php:142
+msgid "<div class=\"blog_pagination\"><ul class=\"pagination\">"
+msgstr ""
+
+#: inc/ovaev-core-functions.php:156 inc/ovaev-core-functions.php:169
+msgid "<li><span class=\"pagi_dots\">...</span></li>"
+msgstr ""
+
+#: templates/loop/date.php:35 templates/loop/date.php:45
+msgid "@"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-gallery.php:14
+msgid "Add image(s)"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-gallery.php:14
+msgid "Add image(s) to gallery"
+msgstr ""
+
+#: admin/class-ovaev-admin-menu.php:32 admin/class-ovaev-admin-menu.php:33
+msgid "Add New"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:30
+#: inc/class-ovaev-custom-post-type.php:31
+msgid "Add New Event"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:115
+msgid "Add New Tag"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:71
+msgid "Add New Type"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:258
+#: elementor/widgets/ova_events_slide.php:223
+msgid "Additional Options"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-location.php:34
+msgid "Address: "
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:873
+msgid "Albanian"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:64
+msgid "Alignment"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:75
+#: elementor/widgets/ova_events_grid.php:679
+#: elementor/widgets/ova_events_list.php:74
+#: elementor/widgets/ovaev-events-cat.php:75
+#: elementor/widgets/ova_events_slide.php:80
+#: elementor/widgets/ova_events_grid2.php:74
+#: elementor/widgets/ova_events_pro.php:74
+#: elementor/widgets/ova_events_list2.php:75
+msgid "All"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:32
+#: elementor/widgets/ova_events_list.php:32
+#: elementor/widgets/ova_events_calen.php:38
+#: elementor/widgets/ovaev-events-cat.php:32
+#: elementor/widgets/ova_events_slide.php:38
+#: elementor/widgets/ova_events_grid2.php:32
+#: elementor/widgets/ova_events_pro.php:32
+#: elementor/widgets/ova_events_list2.php:32
+msgid "All categories"
+msgstr ""
+
+#: inc/class-ovaev-get-data.php:112
+msgid "All Event Type"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:29
+msgid "All Events"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:210
+#: elementor/widgets/ova_events_grid.php:141
+msgid "All Events Button"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:110
+msgid "All Tags"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:66
+msgid "All Types"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:833
+msgid "Arabic"
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:74
+msgid "Archive Event Setting"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:107
+#: elementor/widgets/ova_events_grid.php:189
+#: elementor/widgets/ova_events_list.php:106
+#: elementor/widgets/ovaev-events-cat.php:136
+#: elementor/widgets/ova_events_slide.php:129
+#: elementor/widgets/ova_events_grid2.php:120
+#: elementor/widgets/ova_events_pro.php:106
+#: elementor/widgets/ova_events_list2.php:107
+msgid "Ascending"
+msgstr ""
+
+#: elementor/widgets/ova_events_slide.php:289
+msgid "Autoplay"
+msgstr ""
+
+#: elementor/widgets/ova_events_slide.php:303
+msgid "Autoplay Speed"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:834
+msgid "Azerbaijanian"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:508
+msgid "Backgroud Color: Navigation Button Hover"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:416
+#: elementor/widgets/ova_events_grid.php:426
+#: elementor/widgets/ovaev-events-cat.php:342
+#: elementor/widgets/ovaev-events-cat.php:618
+msgid "Background"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:465
+msgid "Background day Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:286
+#: elementor/widgets/ova_events_calen.php:331
+msgid "Background Event Day"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:164
+msgid "Background Header"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:141
+msgid "Background Heading Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:274
+#: elementor/widgets/ova_events_calen.php:307
+msgid "Background To Day"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event.php:16
+msgid "Basic"
+msgstr ""
+
+#: elementor/widgets/ovaev-events-cat.php:361
+#: elementor/widgets/ovaev-events-cat.php:637
+msgid "Border Radius"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:836
+msgid "Bosanski"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:835
+msgid "Bulgarian"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:487
+msgid "Button Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:344
+msgid "Button Fillter"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:12
+#: elementor/widgets/ova_events_calen.php:155
+msgid "Calendar"
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:61
+msgid "Calendar Language"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:837
+msgid "Català"
+msgstr ""
+
+#: admin/widget/class-ovaev-category-widget.php:19
+msgid "Categories"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:50
+#: elementor/widgets/ova_events_list.php:50
+#: elementor/widgets/ova_events_calen.php:56
+#: elementor/widgets/ovaev-events-cat.php:50
+#: elementor/widgets/ova_events_slide.php:56
+#: elementor/widgets/ova_events_grid2.php:50
+#: elementor/widgets/ova_events_pro.php:50
+#: elementor/widgets/ova_events_list2.php:50
+msgid "Category"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:73
+msgid "Center"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-gallery.php:22
+msgid "Change image"
+msgstr ""
+
+#: templates/search_form.php:33 templates/search_form.php:51
+msgid "Choose Date"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:72
+#: elementor/widgets/ova_events_list.php:71
+#: elementor/widgets/ovaev-events-cat.php:72
+#: elementor/widgets/ova_events_slide.php:77
+#: elementor/widgets/ova_events_grid2.php:71
+#: elementor/widgets/ova_events_pro.php:71
+#: elementor/widgets/ova_events_list2.php:72
+msgid "Choose time"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:361
+#: elementor/widgets/ova_events_grid.php:444
+#: elementor/widgets/ovaev-events-cat.php:304
+#: elementor/widgets/ovaev-events-cat.php:438
+#: elementor/widgets/ovaev-events-cat.php:458
+#: elementor/widgets/ovaev-events-cat.php:507
+#: elementor/widgets/ovaev-events-cat.php:714
+#: elementor/widgets/ovaev-events-cat.php:734
+#: elementor/widgets/ovaev-events-cat.php:807
+#: elementor/widgets/ovaev-events-cat.php:836
+msgid "Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:383
+msgid "Color Active"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:204
+#: elementor/widgets/ova_events_calen.php:225
+msgid "Color Arrow"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:343
+msgid "Color Event Day"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:175
+msgid "Color Header"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:242
+msgid "Color Header Day"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:372
+msgid "Color Hover"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:529
+msgid "Color Loading"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:253
+msgid "Color Number Day"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:319
+msgid "Color To Day"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:518
+msgid "Color: Navigation Button Hover"
+msgstr ""
+
+#: elementor/widgets/ovaev-events-cat.php:100
+#: elementor/widgets/ova_events_slide.php:93
+#: elementor/widgets/ova_events_grid2.php:86
+msgid "Column"
+msgstr ""
+
+#: templates/single-event.php:68 admin/views/ovaev-metabox-event.php:18
+msgid "Contact Details"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:43
+#: elementor/widgets/ova_events_grid.php:408
+#: elementor/widgets/ova_events_list.php:43
+#: elementor/widgets/ova_events_calen.php:49
+#: elementor/widgets/ovaev-events-cat.php:43
+#: elementor/widgets/ovaev-events-cat.php:534
+#: elementor/widgets/ova_events_slide.php:49
+#: elementor/widgets/ova_events_grid2.php:43
+#: elementor/widgets/ova_events_pro.php:43
+#: elementor/widgets/ova_events_list2.php:43
+msgid "Content"
+msgstr ""
+
+#: admin/widget/class-ovaev-event-feature-widget.php:64
+msgid "Count:"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:76
+#: elementor/widgets/ova_events_list.php:75
+#: elementor/widgets/ovaev-events-cat.php:76
+#: elementor/widgets/ova_events_slide.php:81
+#: elementor/widgets/ova_events_grid2.php:75
+#: elementor/widgets/ova_events_pro.php:75
+#: elementor/widgets/ova_events_list2.php:76
+msgid "Current"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:686
+#: elementor/widgets/ova_events_up.php:92
+#: elementor/widgets/ova_events_list.php:91
+#: elementor/widgets/ovaev-events-cat.php:121
+#: elementor/widgets/ova_events_slide.php:114
+#: elementor/widgets/ova_events_grid2.php:105
+#: elementor/widgets/ova_events_pro.php:91
+#: elementor/widgets/ova_events_list2.php:92
+msgid "Custom Sort"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-basic.php:71
+msgid "Custom Sort:"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:840
+msgid "Dansk"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:175
+#: elementor/widgets/ovaev-events-cat.php:488
+#: elementor/widgets/ovaev-events-cat.php:764
+#: elementor/widgets/ovaev-events-cat.php:819
+#: templates/single/time_loc_date.php:15
+msgid "Date"
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:45
+msgid "Date Format"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid2.php:186
+msgid "Day Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:104
+msgid "Days Of The Week"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:703
+msgid "Decreasing"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:106
+#: elementor/widgets/ova_events_grid.php:190
+#: elementor/widgets/ova_events_list.php:105
+#: elementor/widgets/ovaev-events-cat.php:135
+#: elementor/widgets/ova_events_slide.php:128
+#: elementor/widgets/ova_events_grid2.php:119
+#: elementor/widgets/ova_events_pro.php:105
+#: elementor/widgets/ova_events_list2.php:106
+msgid "Descending"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:732
+#: admin/class-ovaev-admin-settings.php:904
+msgid "Display when Header are using Heading Top Page Element"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:863
+msgid "Dutch"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:33
+msgid "Edit Event"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:113
+msgid "Edit Tag"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:69
+msgid "Edit Type"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:846
+msgid "Eesti"
+msgstr ""
+
+#: templates/single-event.php:134
+#: admin/views/ovaev-metabox-event-contact.php:38
+msgid "Email:"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-basic.php:46
+msgid "End date:"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-basic.php:52
+msgid "End Time:"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:843
+msgid "English"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:844
+msgid "English(British)"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-location.php:22
+msgid "Enter a venue"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:847
+msgid "Euskara"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:25
+msgid "Event"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:12
+msgid "Event Filter Ajax"
+msgstr ""
+
+#: templates/archive-event-list.php:29 templates/archive-event-grid.php:23
+#: templates/archive-event-grid-sidebar.php:26
+msgid "Event not found"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:619
+#: admin/class-ovaev-admin-settings.php:632
+msgid "Event Settings"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:131
+msgctxt "Event Tag Slug"
+msgid "event_tag"
+msgstr ""
+
+#: templates/search_form.php:58
+msgid "Event Type"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:88
+msgctxt "Event Type Slug"
+msgid "event_type"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:24 admin/class-ovaev-admin-menu.php:21
+#: admin/class-ovaev-admin-menu.php:22
+msgid "Events"
+msgstr ""
+
+#: elementor/widgets/ovaev-events-cat.php:12
+msgid "Events Grid"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid2.php:12
+msgid "Events Grid 2"
+msgstr ""
+
+#: elementor/widgets/ova_events_list.php:12
+msgid "Events List"
+msgstr ""
+
+#: elementor/widgets/ova_events_list2.php:12
+msgid "Events List 2"
+msgstr ""
+
+#: elementor/widgets/ova_events_pro.php:12
+msgid "Events Programs"
+msgstr ""
+
+#: elementor/widgets/ova_events_slide.php:12
+msgid "Events Slide"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:12
+msgid "Events Upcoming"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:198
+msgid "Excluded Categories"
+msgstr ""
+
+#: admin/widget/class-ovaev-event-feature-widget.php:12
+msgid "Feature Event"
+msgstr ""
+
+#: admin/widget/class-ovaev-event-feature-widget.php:18
+msgid "Featured Event"
+msgstr ""
+
+#: templates/search_form.php:67
+msgid "Find Event"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:848
+msgid "Finnish(Suomi)"
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:129
+#: admin/class-ovaev-admin-settings.php:242
+msgid "Footer"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:849
+msgid "French"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:95
+msgid "Friday"
+msgstr ""
+
+#: templates/search_form.php:22
+msgid "From"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:56
+msgid "Full Width"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:850
+msgid "Galego"
+msgstr ""
+
+#: templates/single-event.php:76 admin/views/ovaev-metabox-event.php:19
+msgid "Gallery"
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:38
+msgid "General Setting"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:627
+msgid "General Settings"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:841
+msgid "German"
+msgstr ""
+
+#: admin/widget/class-ovaev-event-feature-widget.php:9
+msgid "Get feature event"
+msgstr ""
+
+#: admin/widget/class-ovaev-category-widget.php:9
+msgid "Get list category event"
+msgstr ""
+
+#: admin/widget/class-ovaev-tag-widget.php:9
+msgid "Get list tag event"
+msgstr ""
+
+#: admin/widget/class-ovaev-list-event-widget.php:9
+msgid "Get list upcomming event"
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:250
+msgid "Google Key Map"
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:258
+msgid "Google Map Zoom"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:719
+#: elementor/widgets/ova_events_grid.php:55
+#: elementor/widgets/ovaev-events-cat.php:90
+msgid "Grid"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:720
+msgid "Grid Sidebar"
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:121
+#: admin/class-ovaev-admin-settings.php:234
+msgid "Header"
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:113
+#: admin/class-ovaev-admin-settings.php:226
+msgid "Header Background"
+msgstr ""
+
+#: elementor/widgets/ova_events_list.php:125
+#: elementor/widgets/ova_events_calen.php:66
+#: elementor/widgets/ova_events_calen.php:115
+#: elementor/widgets/ovaev-events-cat.php:157
+#: elementor/widgets/ovaev-events-cat.php:284
+msgid "Heading"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:122
+msgid "Heading Color"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:851
+msgid "Hebrew"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:118
+#: elementor/widgets/ova_events_up.php:130
+#: elementor/widgets/ova_events_up.php:142
+#: elementor/widgets/ova_events_up.php:154
+#: elementor/widgets/ova_events_up.php:166
+#: elementor/widgets/ova_events_up.php:178
+#: elementor/widgets/ova_events_up.php:190
+#: elementor/widgets/ova_events_grid.php:95
+#: elementor/widgets/ova_events_grid.php:108
+#: elementor/widgets/ova_events_grid.php:120
+#: elementor/widgets/ova_events_grid.php:132
+#: elementor/widgets/ova_events_grid.php:211
+#: elementor/widgets/ova_events_grid.php:223
+#: elementor/widgets/ova_events_grid.php:235
+#: elementor/widgets/ova_events_grid.php:247
+#: elementor/widgets/ova_events_slide.php:140
+#: elementor/widgets/ova_events_slide.php:152
+#: elementor/widgets/ova_events_slide.php:164
+#: elementor/widgets/ova_events_slide.php:176
+#: elementor/widgets/ova_events_slide.php:188
+#: elementor/widgets/ova_events_slide.php:200
+#: elementor/widgets/ova_events_slide.php:212
+#: elementor/widgets/ova_events_grid2.php:131
+#: elementor/widgets/ova_events_grid2.php:143
+#: elementor/widgets/ova_events_grid2.php:155
+#: elementor/widgets/ova_events_grid2.php:167
+#: elementor/widgets/ova_events_pro.php:117
+#: elementor/widgets/ova_events_pro.php:129
+#: elementor/widgets/ova_events_pro.php:141
+#: elementor/widgets/ova_events_pro.php:153
+#: elementor/widgets/ova_events_pro.php:165
+#: elementor/widgets/ova_events_list2.php:127
+#: elementor/widgets/ova_events_list2.php:139
+#: elementor/widgets/ova_events_list2.php:151
+#: elementor/widgets/ova_events_list2.php:163
+msgid "Hide"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:455
+#: elementor/widgets/ovaev-events-cat.php:451
+#: elementor/widgets/ovaev-events-cat.php:727
+msgid "Hover"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:286
+msgid "Hover All Events Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:497
+msgid "Hover Button Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:243
+#: elementor/widgets/ovaev-events-cat.php:556
+msgid "Hover Events Type Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:275
+#: elementor/widgets/ovaev-events-cat.php:591
+#: elementor/widgets/ova_events_pro.php:228
+msgid "Hover More Detail Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:254
+#: elementor/widgets/ova_events_list.php:235
+#: elementor/widgets/ovaev-events-cat.php:567
+#: elementor/widgets/ova_events_pro.php:206
+msgid "Hover Title Color"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid2.php:219
+msgid "Hover Title Color "
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:852
+msgid "Hrvatski"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-contact.php:45
+msgid "https://ovatheme.com"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://themeforest.net/user/ovatheme"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://themeforest.net/user/ovatheme/portfolio"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:853
+msgid "Hungarian"
+msgstr ""
+
+#: elementor/widgets/ovaev-events-cat.php:775
+msgid "Icon"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:264
+#: elementor/widgets/ova_events_grid.php:476
+#: elementor/widgets/ovaev-events-cat.php:579
+#: elementor/widgets/ova_events_grid2.php:238
+#: elementor/widgets/ova_events_pro.php:217
+#: elementor/widgets/ova_events_list2.php:244
+msgid "Icon Color"
+msgstr ""
+
+#: elementor/widgets/ovaev-events-cat.php:783
+msgid "Icon Size"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:688
+#: elementor/widgets/ova_events_up.php:94
+#: elementor/widgets/ova_events_grid.php:176
+#: elementor/widgets/ova_events_list.php:93
+#: elementor/widgets/ovaev-events-cat.php:123
+#: elementor/widgets/ova_events_slide.php:116
+#: elementor/widgets/ova_events_grid2.php:106
+#: elementor/widgets/ova_events_pro.php:92
+#: elementor/widgets/ova_events_list2.php:94
+msgid "ID"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:200
+msgid "ID category"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:201
+msgid "ID category, example: 5, 7"
+msgstr ""
+
+#: inc/ovaev-core-functions.php:227
+msgid "In"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:702
+msgid "Increasing"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:854
+msgid "Indonesian"
+msgstr ""
+
+#: elementor/widgets/ova_events_slide.php:275
+msgid "Infinite Loop"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-contact.php:39
+msgid "info@company.com"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:855
+msgid "Italian"
+msgstr ""
+
+#: elementor/widgets/ovaev-events-cat.php:331
+#: elementor/widgets/ovaev-events-cat.php:607
+msgid "Item"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:26
+msgid "Item Archives"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:27
+msgid "Item Attributes"
+msgstr ""
+
+#: elementor/widgets/ova_events_slide.php:240
+msgid "Item Number"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:856
+msgid "Japanese"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:857
+#: admin/class-ovaev-admin-settings.php:858
+msgid "Korean"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-location.php:41
+msgid "Latitude: "
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:860
+msgid "Latvian"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:43
+msgid "Layout"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:69
+msgid "Left"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:718
+#: elementor/widgets/ovaev-events-cat.php:89
+msgid "List"
+msgstr ""
+
+#: elementor/widgets/ovaev-events-cat.php:91
+msgid "List 2"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:859
+msgid "Lithuanian"
+msgstr ""
+
+#: templates/single-event.php:60 admin/views/ovaev-metabox-event.php:17
+#: templates/single/time_loc_location.php:12
+msgid "Location"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-location.php:49
+msgid "Longitude: "
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:861
+msgid "Macedonian"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-location.php:20
+msgid "Map"
+msgstr ""
+
+#: elementor/widgets/ovaev-events-cat.php:315
+#: elementor/widgets/ovaev-events-cat.php:393
+#: elementor/widgets/ovaev-events-cat.php:473
+#: elementor/widgets/ovaev-events-cat.php:518
+#: elementor/widgets/ovaev-events-cat.php:669
+#: elementor/widgets/ovaev-events-cat.php:749
+#: elementor/widgets/ovaev-events-cat.php:847
+msgid "Margin"
+msgstr ""
+
+#: elementor/widgets/ova_events_slide.php:230
+msgid "Margin Right Items"
+msgstr ""
+
+#: elementor/widgets/ova_events_list.php:127
+msgid "Meetings"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:91
+msgid "Monday"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:862
+msgid "Mongolian"
+msgstr ""
+
+#: templates/loop/readmore2.php:14 templates/loop/readmore.php:14
+msgid "More Details"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:32
+msgid "New Item"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:116
+msgid "New Tag"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:72
+msgid "New Type"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-location.php:8
+msgid "New York"
+msgstr ""
+
+#: inc/ovaev-core-functions.php:178 templates/single/nav.php:43
+#: templates/single/nav.php:48
+msgid "Next"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:668
+#: admin/class-ovaev-admin-settings.php:988
+#: admin/class-ovaev-admin-settings.php:1005
+#: admin/class-ovaev-admin-settings.php:1022
+#: admin/class-ovaev-admin-settings.php:1039
+#: admin/class-ovaev-admin-settings.php:1056
+#: admin/class-ovaev-admin-settings.php:1073
+#: admin/class-ovaev-admin-settings.php:1090
+#: admin/class-ovaev-admin-settings.php:1107
+#: admin/class-ovaev-admin-settings.php:1124
+#: admin/class-ovaev-admin-settings.php:1141
+#: admin/class-ovaev-admin-settings.php:1158
+#: admin/class-ovaev-admin-settings.php:1175
+#: admin/class-ovaev-admin-settings.php:1192
+#: admin/class-ovaev-admin-settings.php:1209
+#: admin/class-ovaev-admin-settings.php:1226
+#: admin/class-ovaev-admin-settings.php:1243
+#: admin/class-ovaev-admin-settings.php:1260
+#: admin/class-ovaev-admin-settings.php:1277
+#: admin/class-ovaev-admin-settings.php:1294
+#: admin/class-ovaev-admin-settings.php:1311
+#: admin/class-ovaev-admin-settings.php:1328
+#: admin/class-ovaev-admin-settings.php:1345
+#: admin/class-ovaev-admin-settings.php:1362
+#: admin/class-ovaev-admin-settings.php:1379
+#: admin/class-ovaev-admin-settings.php:1396
+#: admin/class-ovaev-admin-settings.php:1413
+#: admin/class-ovaev-admin-settings.php:1430
+#: elementor/widgets/ova_events_slide.php:265
+#: elementor/widgets/ova_events_slide.php:280
+#: elementor/widgets/ova_events_slide.php:294
+#: elementor/widgets/ova_events_slide.php:331
+#: elementor/widgets/ova_events_slide.php:345
+msgid "No"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-basic.php:60
+msgid "No. 1, Broadway, New York"
+msgstr ""
+
+#: elementor/widgets/ovaev-events-cat.php:431
+#: elementor/widgets/ovaev-events-cat.php:707
+msgid "Normal"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:864
+msgid "Norwegian"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:37
+msgid "Not found"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:38
+msgid "Not found in Trash"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:742
+msgid "Not Found Project"
+msgstr ""
+
+#: elementor/widgets/ova_events_slide.php:242
+msgid "Number Item"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:162
+msgid "Number Post"
+msgstr ""
+
+#: elementor/widgets/ova_events_list2.php:115
+msgid "OffSet"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid2.php:90
+msgid "One Columns"
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:105
+#: elementor/widgets/ova_events_up.php:102
+#: elementor/widgets/ova_events_grid.php:185
+#: elementor/widgets/ova_events_list.php:101
+#: elementor/widgets/ovaev-events-cat.php:131
+#: elementor/widgets/ova_events_slide.php:124
+#: elementor/widgets/ova_events_grid2.php:115
+#: elementor/widgets/ova_events_pro.php:101
+#: elementor/widgets/ova_events_list2.php:102
+msgid "Order"
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:97
+#: elementor/widgets/ova_events_up.php:87
+#: elementor/widgets/ova_events_list.php:86
+#: elementor/widgets/ovaev-events-cat.php:116
+#: elementor/widgets/ova_events_slide.php:109
+#: elementor/widgets/ova_events_grid2.php:100
+#: elementor/widgets/ova_events_pro.php:86
+#: elementor/widgets/ova_events_list2.php:87
+msgid "Order By"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:171
+msgid "OrderBy"
+msgstr ""
+
+#: templates/single-event.php:106
+#: admin/views/ovaev-metabox-event-contact.php:23
+msgid "Organizer Name:"
+msgstr ""
+
+#. Author of the plugin
+msgid "Ovatheme"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-contact.php:26
+msgid "Ovatheme Company"
+msgstr ""
+
+#. Name of the plugin
+#. Description of the plugin
+#: elementor/class-ova-register-elementor.php:56
+msgid "Ovatheme Events"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:394
+#: elementor/widgets/ovaev-events-cat.php:381
+#: elementor/widgets/ovaev-events-cat.php:657
+msgid "Padding"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:28
+msgid "Parent Item:"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:111
+msgid "Parent Tag"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:112
+msgid "Parent Tag:"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:67
+msgid "Parent Type"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:68
+msgid "Parent Type:"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:78
+#: elementor/widgets/ova_events_list.php:77
+#: elementor/widgets/ovaev-events-cat.php:78
+#: elementor/widgets/ova_events_slide.php:83
+#: elementor/widgets/ova_events_grid2.php:77
+#: elementor/widgets/ova_events_pro.php:77
+#: elementor/widgets/ova_events_list2.php:78
+msgid "Past"
+msgstr ""
+
+#: elementor/widgets/ova_events_slide.php:260
+msgid "Pause on Hover"
+msgstr ""
+
+#: templates/single-event.php:116
+#: admin/views/ovaev-metabox-event-contact.php:32
+msgid "Phone:"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:865
+msgid "Polish"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:866
+msgid "Portuguese"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:867
+msgid "Português"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:62
+#: elementor/widgets/ova_events_list.php:61
+#: elementor/widgets/ovaev-events-cat.php:62
+#: elementor/widgets/ova_events_slide.php:67
+#: elementor/widgets/ova_events_grid2.php:61
+#: elementor/widgets/ova_events_pro.php:61
+#: elementor/widgets/ova_events_list2.php:62
+msgid "Post Total"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:41
+msgid "Post Type Description"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:22
+msgctxt "Post Type General Name"
+msgid "Events"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:23
+msgctxt "Post Type Singular Name"
+msgid "Event"
+msgstr ""
+
+#: inc/ovaev-core-functions.php:146 templates/single/nav.php:19
+#: templates/single/nav.php:24
+msgid "Previous"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:68
+msgid "Public Meeting"
+msgstr ""
+
+#: elementor/widgets/ovaev-events-cat.php:183
+msgid "Read More"
+msgstr ""
+
+#: templates/single/related.php:12
+msgid "Related Events"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-gallery.php:23
+msgid "Remove image"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:77
+msgid "Right"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:868
+msgid "Romanian"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:869
+msgid "Russian"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:96
+msgid "Saturday"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:36
+msgid "Search Item"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:109
+msgid "Search Tags"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:65
+msgid "Search Types"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:212
+#: elementor/widgets/ova_events_grid.php:143
+#: elementor/widgets/ovaev-events-cat.php:185
+msgid "See All Events"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:874
+msgid "Serbian"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:875
+msgid "Serbian (Srpski)"
+msgstr ""
+
+#: elementor/widgets/ova_events_slide.php:252
+msgid "Set how many slides are scrolled per swipe."
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:153
+msgid "Setting Post"
+msgstr ""
+
+#: admin/class-ovaev-admin-menu.php:56 admin/class-ovaev-admin-menu.php:57
+#: elementor/widgets/ova_events_grid.php:36
+msgid "Settings"
+msgstr ""
+
+#: templates/single/share.php:6
+msgid "Share Article "
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:117
+#: elementor/widgets/ova_events_up.php:129
+#: elementor/widgets/ova_events_up.php:141
+#: elementor/widgets/ova_events_up.php:153
+#: elementor/widgets/ova_events_up.php:165
+#: elementor/widgets/ova_events_up.php:177
+#: elementor/widgets/ova_events_up.php:189
+#: elementor/widgets/ova_events_grid.php:94
+#: elementor/widgets/ova_events_grid.php:107
+#: elementor/widgets/ova_events_grid.php:119
+#: elementor/widgets/ova_events_grid.php:131
+#: elementor/widgets/ova_events_grid.php:210
+#: elementor/widgets/ova_events_grid.php:222
+#: elementor/widgets/ova_events_grid.php:234
+#: elementor/widgets/ova_events_grid.php:246
+#: elementor/widgets/ova_events_slide.php:139
+#: elementor/widgets/ova_events_slide.php:151
+#: elementor/widgets/ova_events_slide.php:163
+#: elementor/widgets/ova_events_slide.php:175
+#: elementor/widgets/ova_events_slide.php:187
+#: elementor/widgets/ova_events_slide.php:199
+#: elementor/widgets/ova_events_slide.php:211
+#: elementor/widgets/ova_events_grid2.php:130
+#: elementor/widgets/ova_events_grid2.php:142
+#: elementor/widgets/ova_events_grid2.php:154
+#: elementor/widgets/ova_events_grid2.php:166
+#: elementor/widgets/ova_events_pro.php:116
+#: elementor/widgets/ova_events_pro.php:128
+#: elementor/widgets/ova_events_pro.php:140
+#: elementor/widgets/ova_events_pro.php:152
+#: elementor/widgets/ova_events_pro.php:164
+#: elementor/widgets/ova_events_list2.php:126
+#: elementor/widgets/ova_events_list2.php:138
+#: elementor/widgets/ova_events_list2.php:150
+#: elementor/widgets/ova_events_list2.php:162
+msgid "Show"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:105
+msgid "Show All"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:199
+#: elementor/widgets/ova_events_grid.php:129
+msgid "Show All Events Button"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:156
+#: admin/class-ovaev-admin-settings.php:303
+#: elementor/widgets/ova_events_up.php:139
+#: elementor/widgets/ovaev-events-cat.php:229
+#: elementor/widgets/ova_events_slide.php:161
+msgid "Show Category"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:411
+msgid "Show Comment"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:321
+msgid "Show Contact Details Tab"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:276
+#: elementor/widgets/ova_events_up.php:115
+#: elementor/widgets/ova_events_grid.php:208
+#: elementor/widgets/ova_events_list.php:137
+#: elementor/widgets/ovaev-events-cat.php:206
+#: elementor/widgets/ova_events_slide.php:137
+#: elementor/widgets/ova_events_grid2.php:128
+#: elementor/widgets/ova_events_pro.php:114
+#: elementor/widgets/ova_events_list2.php:124
+msgid "Show Date"
+msgstr ""
+
+#: elementor/widgets/ova_events_slide.php:326
+msgid "Show Dots"
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:89
+msgid "Show event in past"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:92
+msgid "Show Filter"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:183
+#: elementor/widgets/ova_events_up.php:163
+#: elementor/widgets/ovaev-events-cat.php:242
+#: elementor/widgets/ova_events_slide.php:185
+#: elementor/widgets/ova_events_pro.php:138
+msgid "Show Full Date"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:366
+msgid "Show Gallery Tab"
+msgstr ""
+
+#: elementor/widgets/ova_events_list.php:114
+#: elementor/widgets/ova_events_calen.php:75
+#: elementor/widgets/ovaev-events-cat.php:144
+msgid "Show Heading"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:267
+msgid "Show Image"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:192
+#: admin/class-ovaev-admin-settings.php:294
+#: elementor/widgets/ova_events_up.php:175
+#: elementor/widgets/ova_events_grid.php:244
+#: elementor/widgets/ovaev-events-cat.php:255
+#: elementor/widgets/ova_events_slide.php:197
+#: elementor/widgets/ova_events_grid2.php:164
+#: elementor/widgets/ova_events_pro.php:150
+#: elementor/widgets/ova_events_list2.php:160
+msgid "Show Location"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:312
+msgid "Show Map Tab"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:201
+#: elementor/widgets/ova_events_up.php:187
+#: elementor/widgets/ovaev-events-cat.php:268
+#: elementor/widgets/ova_events_slide.php:209
+#: elementor/widgets/ova_events_pro.php:162
+msgid "Show More Details"
+msgstr ""
+
+#: elementor/widgets/ova_events_slide.php:340
+msgid "Show Nav"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:384
+msgid "Show Navigation"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:117
+msgid "Show Only Featured"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:339
+msgid "Show Organizer Email"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:330
+msgid "Show Organizer Name"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:348
+msgid "Show Organizer Phone"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:357
+msgid "Show Organizer Website"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:210
+msgid "Show Pagination"
+msgstr ""
+
+#: elementor/widgets/ovaev-events-cat.php:170
+msgid "Show Read More"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:402
+msgid "Show Related Events"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:138
+msgid "Show Search Form"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:393
+msgid "Show Share Social"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:420
+msgid "Show Sidebar"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:174
+msgid "Show Simple Date"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:375
+msgid "Show Tag"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:147
+#: elementor/widgets/ova_events_up.php:127
+#: elementor/widgets/ovaev-events-cat.php:216
+#: elementor/widgets/ova_events_slide.php:149
+msgid "Show Thumbnail"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:285
+#: elementor/widgets/ova_events_grid.php:232
+#: elementor/widgets/ova_events_grid2.php:152
+#: elementor/widgets/ova_events_list2.php:148
+msgid "Show Time"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:165
+#: elementor/widgets/ova_events_up.php:151
+#: elementor/widgets/ova_events_grid.php:220
+#: elementor/widgets/ova_events_list.php:147
+#: elementor/widgets/ovaev-events-cat.php:196
+#: elementor/widgets/ova_events_slide.php:173
+#: elementor/widgets/ova_events_grid2.php:140
+#: elementor/widgets/ova_events_pro.php:126
+#: elementor/widgets/ova_events_list2.php:136
+msgid "Show Title"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:838
+msgid "Simplified Chinese"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:881
+msgid "Simplified Chinese "
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:219
+msgid "Single Event Setting"
+msgstr ""
+
+#: templates/single/nav.php:32
+msgid "Slash"
+msgstr ""
+
+#: elementor/widgets/ova_events_slide.php:250
+msgid "Slides to Scroll"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:871
+msgid "Slovenčina"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:872
+msgid "Slovenščina"
+msgstr ""
+
+#: elementor/widgets/ova_events_slide.php:317
+msgid "Smart Speed"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:845
+msgid "Spanish"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-basic.php:65
+msgid "Special Event:"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:687
+#: elementor/widgets/ova_events_up.php:93
+#: elementor/widgets/ova_events_list.php:92
+#: elementor/widgets/ovaev-events-cat.php:122
+#: elementor/widgets/ova_events_slide.php:115
+#: elementor/widgets/ova_events_grid2.php:107
+#: elementor/widgets/ova_events_pro.php:93
+#: elementor/widgets/ova_events_list2.php:93
+msgid "Start Date"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-basic.php:34
+msgid "Start date:"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-basic.php:40
+msgid "Start Time:"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:224
+#: elementor/widgets/ova_events_list.php:159
+#: elementor/widgets/ova_events_grid2.php:178
+#: elementor/widgets/ova_events_pro.php:176
+#: elementor/widgets/ova_events_list2.php:173
+msgid "Style"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:90
+msgid "Sunday"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:876
+msgid "Svenska"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:870
+msgid "Swedish"
+msgstr ""
+
+#: inc/ovaev-hooks.php:9
+msgid "Tag"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:117 admin/class-ovaev-admin-menu.php:48
+#: admin/class-ovaev-admin-menu.php:49
+#: admin/widget/class-ovaev-tag-widget.php:17
+msgid "Tags"
+msgstr ""
+
+#: inc/ovaev-core-functions.php:256
+msgid "Tags: "
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:107
+msgctxt "taxonomy general name"
+msgid "Tags"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:63
+msgctxt "taxonomy general name"
+msgid "Types"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:108
+msgctxt "taxonomy singular name"
+msgid "Tag"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:64
+msgctxt "taxonomy singular name"
+msgid "Type"
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:81
+msgid "Template"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:877
+msgid "Thai"
+msgstr ""
+
+#: elementor/widgets/ovaev-events-cat.php:105
+#: elementor/widgets/ova_events_slide.php:98
+#: elementor/widgets/ova_events_grid2.php:92
+msgid "Three Columns"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:94
+msgid "Thursday"
+msgstr ""
+
+#: templates/single/time_loc_time.php:21
+msgid "Time"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid2.php:249
+#: elementor/widgets/ova_events_list2.php:233
+msgid "Time Color"
+msgstr ""
+
+#. ID
+#: admin/class-ovaev-admin-settings.php:53
+msgid "Time Format"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:685
+#: elementor/widgets/ova_events_up.php:91
+#: elementor/widgets/ova_events_grid.php:177
+#: elementor/widgets/ova_events_grid.php:435
+#: elementor/widgets/ova_events_list.php:90
+#: elementor/widgets/ovaev-events-cat.php:120
+#: elementor/widgets/ovaev-events-cat.php:408
+#: elementor/widgets/ovaev-events-cat.php:684
+#: elementor/widgets/ova_events_slide.php:113
+#: elementor/widgets/ova_events_grid2.php:104
+#: elementor/widgets/ova_events_pro.php:90
+#: elementor/widgets/ova_events_list2.php:91
+msgid "Title"
+msgstr ""
+
+#: elementor/widgets/ova_events_list.php:216
+#: elementor/widgets/ova_events_grid2.php:208
+msgid "Title Color"
+msgstr ""
+
+#: admin/widget/class-ovaev-event-feature-widget.php:57
+msgid "Title:"
+msgstr ""
+
+#: templates/search_form.php:41
+msgid "To"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:882
+msgid "Traditional Chinese"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:92
+msgid "Tuesday"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:878
+msgid "Turkish"
+msgstr ""
+
+#: elementor/widgets/ovaev-events-cat.php:104
+#: elementor/widgets/ova_events_slide.php:97
+#: elementor/widgets/ova_events_grid2.php:91
+msgid "Two Columns"
+msgstr ""
+
+#: inc/ovaev-hooks.php:12 inc/class-ovaev-custom-post-type.php:78
+#: admin/class-ovaev-admin-menu.php:40 admin/class-ovaev-admin-menu.php:41
+#: elementor/widgets/ova_events_grid.php:51
+msgid "Type"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:73
+msgid "Types"
+msgstr ""
+
+#: elementor/widgets/ova_events_grid.php:353
+msgid "Typography"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:879
+msgid "Ukrainian"
+msgstr ""
+
+#: elementor/widgets/ova_events_up.php:77
+#: elementor/widgets/ova_events_list.php:76
+#: elementor/widgets/ovaev-events-cat.php:77
+#: elementor/widgets/ova_events_slide.php:82
+#: elementor/widgets/ova_events_grid2.php:76
+#: elementor/widgets/ova_events_pro.php:76
+#: elementor/widgets/ova_events_list2.php:77
+msgid "Upcoming"
+msgstr ""
+
+#: admin/widget/class-ovaev-list-event-widget.php:17
+#: elementor/widgets/ovaev-events-cat.php:159
+msgid "Upcoming Events"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:114
+msgid "Update Tag"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:70
+msgid "Update Type"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:730
+#: admin/class-ovaev-admin-settings.php:902
+msgid "Upload Image"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:53
+msgctxt "URL slug"
+msgid "event"
+msgstr ""
+
+#: admin/views/ovaev-metabox-event-basic.php:59
+msgid "Venue:"
+msgstr ""
+
+#: elementor/widgets/ovaev-events-cat.php:86
+msgid "Version"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:880
+msgid "Vietnamese"
+msgstr ""
+
+#: admin/widget/class-ovaev-list-event-widget.php:109
+msgid "View All Events"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:34
+msgid "View Item"
+msgstr ""
+
+#: inc/class-ovaev-custom-post-type.php:35
+msgid "View Items"
+msgstr ""
+
+#: templates/single-event.php:144
+#: admin/views/ovaev-metabox-event-contact.php:44
+msgid "Website:"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:93
+msgid "Wednesday"
+msgstr ""
+
+#: elementor/widgets/ova_events_calen.php:86
+msgid "Week Starts On"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:665
+#: admin/class-ovaev-admin-settings.php:985
+#: admin/class-ovaev-admin-settings.php:1002
+#: admin/class-ovaev-admin-settings.php:1019
+#: admin/class-ovaev-admin-settings.php:1036
+#: admin/class-ovaev-admin-settings.php:1053
+#: admin/class-ovaev-admin-settings.php:1070
+#: admin/class-ovaev-admin-settings.php:1087
+#: admin/class-ovaev-admin-settings.php:1104
+#: admin/class-ovaev-admin-settings.php:1121
+#: admin/class-ovaev-admin-settings.php:1138
+#: admin/class-ovaev-admin-settings.php:1155
+#: admin/class-ovaev-admin-settings.php:1172
+#: admin/class-ovaev-admin-settings.php:1189
+#: admin/class-ovaev-admin-settings.php:1206
+#: admin/class-ovaev-admin-settings.php:1223
+#: admin/class-ovaev-admin-settings.php:1240
+#: admin/class-ovaev-admin-settings.php:1257
+#: admin/class-ovaev-admin-settings.php:1274
+#: admin/class-ovaev-admin-settings.php:1291
+#: admin/class-ovaev-admin-settings.php:1308
+#: admin/class-ovaev-admin-settings.php:1325
+#: admin/class-ovaev-admin-settings.php:1342
+#: admin/class-ovaev-admin-settings.php:1359
+#: admin/class-ovaev-admin-settings.php:1376
+#: admin/class-ovaev-admin-settings.php:1393
+#: admin/class-ovaev-admin-settings.php:1410
+#: admin/class-ovaev-admin-settings.php:1427
+#: elementor/widgets/ova_events_slide.php:264
+#: elementor/widgets/ova_events_slide.php:279
+#: elementor/widgets/ova_events_slide.php:293
+#: elementor/widgets/ova_events_slide.php:330
+#: elementor/widgets/ova_events_slide.php:344
+msgid "Yes"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:963
+msgid ""
+"You can get here: https://developers.google."
+"com/maps/documentation/javascript/get-api-key"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:839
+msgid "Čeština"
+msgstr ""
+
+#: admin/class-ovaev-admin-settings.php:842
+msgid "Ελληνικά"
+msgstr ""

@@ -1,0 +1,36 @@
+.roc-faq {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.faq-question {
+    width: 100%;
+    background: linear-gradient(180deg, #0b5fa5, #083f73);
+    color: #fff;
+    padding: 18px 22px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    margin-bottom: 12px;
+}
+
+.faq-question::after {
+    content: '+';
+    float: right;
+    font-size: 22px;
+}
+
+.faq-question.active::after {
+    content: '-';
+}
+
+.faq-answer {
+    display: none;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}

@@ -1,0 +1,83 @@
+/* ===== FILTERS ===== */
+.roc-filters {
+    margin-bottom: 25px;
+}
+.roc-filters select, .roc-filters button {
+    padding: 8px 12px;
+    margin-right: 8px;
+}
+
+/* ===== GRID ===== */
+.roc-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+.roc-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+.roc-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.roc-card h3 {
+    font-size: 16px;
+    margin: 10px;
+}
+.roc-card span {
+    display: block;
+    margin: 0 10px 10px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* ===== MODAL ===== */
+.roc-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    z-index: 9999;
+}
+.roc-modal-box {
+    background: #fff;
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    position: relative;
+}
+.roc-modal-box img {
+    width: 60%;
+    height: 420px;
+    object-fit: cover;
+}
+.roc-modal-text {
+    width: 40%;
+}
+.roc-modal-text h2 { margin-top: 0; font-size: 22px; }
+.roc-modal-text p { font-size: 15px; line-height: 1.6; }
+.roc-close {
+    color: #fff;
+    font-size: 32px;
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    cursor: pointer;
+}
+.roc-nav button, #rocDownload {
+    padding: 8px 14px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .roc-gallery-grid { grid-template-columns: 1fr; }
+    .roc-modal-box { flex-direction: column; }
+    .roc-modal-box img, .roc-modal-text { width: 100%; }
+}

@@ -1,0 +1,283 @@
+/* ==================================================
+   GLOBAL RESET
+================================================== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ==================================================
+   GLOBAL CONTAINER
+================================================== */
+.roc-container {
+    width: 100%;
+    max-width: 1320px;   /* adjust if needed */
+    margin: 0 auto;
+    padding: 0 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ==================================================
+   HEADER WRAPPER
+================================================== */
+.roc-header {
+    width: 100%;
+}
+
+/* ==================================================
+   TOP HEADER
+================================================== */
+.roc-top {
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid #dcdcdc;
+    padding: 12px 0;
+}
+
+.roc-top-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo + Title */
+.roc-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.roc-brand img {
+    height: 75px;
+    width: auto;
+}
+
+/* Titles */
+.roc-title h1 {
+    font-size: 14px;
+    margin: 0;
+    font-weight: normal;
+    color: #333;
+}
+
+.roc-title h2 {
+    font-size: 22px;
+    margin: 0;
+    font-weight: bold;
+    color: #0a3d73;
+}
+
+.roc-title span {
+    font-size: 13px;
+    color: #555;
+}
+
+/* Right Section */
+.roc-right {
+    text-align: right;
+}
+
+.roc-lang {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.roc-lang a {
+    color: #0056a6;
+    text-decoration: none;
+    margin: 0 3px;
+}
+
+.roc-lang a:hover {
+    text-decoration: underline;
+}
+
+/* Search */
+.roc-search input[type="search"] {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    outline: none;
+    width: 180px;
+}
+
+/* eROC link */
+.roc-link {
+    display: inline-block;
+    margin-left: 10px;
+    font-weight: bold;
+    color: #0056a6;
+    text-decoration: none;
+}
+
+.roc-link:hover {
+    text-decoration: underline;
+}
+
+/* ==================================================
+   NAVIGATION BAR
+================================================== */
+.roc-nav {
+    width: 100%;
+    background: linear-gradient(to right, #0a3d73, #1e88d1);
+}
+
+/* Main Menu */
+.roc-menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Remove bullets */
+.roc-menu li,
+.roc-menu li::marker {
+    list-style: none;
+}
+
+/* Menu Items */
+.roc-menu > li {
+    position: relative;
+}
+
+/* Menu Links */
+.roc-menu > li > a {
+    display: block;
+    padding: 14px 20px;
+    color: #ffffff;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* Hover */
+.roc-menu > li > a:hover {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+/* ==================================================
+   DROPDOWN MENU
+================================================== */
+.roc-menu li ul {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 220px;
+    background: #ffffff;
+    display: none;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    z-index: 9999;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* Show dropdown */
+.roc-menu li:hover > ul {
+    display: block;
+}
+
+/* Dropdown links */
+.roc-menu li ul li a {
+    display: block;
+    padding: 10px 15px;
+    color: #003366;
+    text-decoration: none;
+    font-weight: 500;
+    border-bottom: 1px solid #eee;
+}
+
+/* Dropdown hover */
+.roc-menu li ul li a:hover {
+    background: #f2f5f8;
+    color: #8a1538;
+}
+
+/* Dropdown arrow */
+.roc-menu > li.menu-item-has-children > a::after {
+    content: " ▼";
+    font-size: 10px;
+}
+
+/* ==================================================
+   RESPONSIVE
+================================================== */
+@media (max-width: 991px) {
+
+    .roc-top-flex {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .roc-right {
+        text-align: left;
+    }
+
+    .roc-search input[type="search"] {
+        width: 100%;
+    }
+
+    .roc-menu {
+        flex-wrap: wrap;
+    }
+
+    .roc-menu > li > a {
+        padding: 12px 15px;
+    }
+}
+/* ==========================================
+   REVOLUTION SLIDER WIDTH FIX (SHORTCODE)
+========================================== */
+
+/* Stop slider from breaking page width */
+.rev_slider_wrapper {
+    max-width: 100% !important;
+    overflow: hidden !important;
+}
+
+/* Neutralize full-viewport tricks */
+.rev_slider_wrapper.fullwidthbanner-container,
+.rev_slider_wrapper.fullwidthbanner-container > .rev_slider {
+    width: 100% !important;
+    margin-left: 0 !important;
+    left: 0 !important;
+    transform: none !important;
+}
+
+/* Safety: prevent horizontal scroll */
+html, body {
+    overflow-x: hidden;
+}
+
+
+/* NAV FLEX */
+.roc-nav-flex {
+    display: flex;
+    align-items: center;
+}
+
+/* MENU LEFT */
+.roc-menu {
+    display: flex;
+    gap: 28px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* PUSH eROC IMAGE TO RIGHT */
+.roc-eroc-menu {
+    margin-left: auto;
+}
+
+/* eROC IMAGE SIZE */
+.roc-eroc-menu img {
+    height: 36px;   /* adjust if needed */
+    width: auto;
+    cursor: pointer;
+}

@@ -1,0 +1,773 @@
+
+---Downloaded files---
+The import files for: Demo Import were successfully downloaded!
+Initial max execution time = 120
+Files info:
+Site URL = http://localhost/roc
+Data file = C:\xampp\htdocs\roc/wp-content/themes/egovt/install_resource/demo_import/demo-content.xml
+Widget file = C:\xampp\htdocs\roc/wp-content/themes/egovt/install_resource/demo_import/widgets.wie
+Customizer file = C:\xampp\htdocs\roc/wp-content/themes/egovt/install_resource/demo_import/customize.dat
+Redux files:
+not defined!
+
+---ocdi/before_content_import---
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Accessories
+[WARNING] Failed to import give_forms_category Childrends
+[WARNING] Failed to import product_tag City
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_tag Design
+[WARNING] Failed to import product_tag Development
+[WARNING] Failed to import give_forms_category Education
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import give_forms_category Food
+[WARNING] Failed to import product_tag Goverment
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import give_forms_category Health
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_tag Road
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_tag Smart City
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import give_forms_category Water
+
+
+---Importing widgets---
+Directory Sidebar  : 
+
+Custom HTML - No Title - Imported
+
+Event Sidebar : 
+
+Feature Event - Feature Events - Widget already exists
+Categories Event - Categories - Widget already exists
+Upcomming Event - Upcoming Event - Widget already exists
+Gallery - Photo Gallery - Widget already exists
+Tag Event - Tags - Widget already exists
+
+Main Sidebar : 
+
+Custom HTML - No Title - Imported
+Categories - No Title - Widget already exists
+Recent Posts With Thumbnails - Recent News - Imported
+Gallery - Photo Gallery - Widget already exists
+Tag Cloud - Tags - Widget already exists
+Image - No Title - Imported
+
+woo-sidebar : Sidebar does not exist in theme (moving widget to Inactive)
+
+Custom HTML - No Title - Imported to Inactive
+woocommerce_product_categories - Product categories - Site does not support widget
+woocommerce_price_filter - Filter by price - Site does not support widget
+woocommerce_products - Featured Products - Site does not support widget
+woocommerce_product_tag_cloud - Product tags - Site does not support widget
+
+give-forms-sidebar : Sidebar does not exist in theme (moving widget to Inactive)
+
+Custom HTML - No Title - Imported to Inactive
+Categories Give - No Title - Widget already exists
+List Give - No Title - Widget already exists
+Image - No Title - Imported to Inactive
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+

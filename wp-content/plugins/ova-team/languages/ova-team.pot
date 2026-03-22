@@ -1,0 +1,716 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ovatheme Team\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-10-14 10:41+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.11; wp-6.6.2\n"
+"X-Domain: ova-team"
+
+#: elementor/widgets/ova_team.php:88
+msgid "2 Columns"
+msgstr ""
+
+#: inc/class-customize.php:103
+msgid "2 columns"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:89
+msgid "3 Columns"
+msgstr ""
+
+#: inc/class-customize.php:104
+msgid "3 columns"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:90
+msgid "4 Columns"
+msgstr ""
+
+#: inc/class-customize.php:105
+msgid "4 columns"
+msgstr ""
+
+#: inc/ova-core-functions.php:127
+msgid "</ul></div>"
+msgstr ""
+
+#: inc/ova-core-functions.php:91
+msgid "<div class=\"blog_pagination\"><ul class=\"pagination\">"
+msgstr ""
+
+#: inc/ova-core-functions.php:104 inc/ova-core-functions.php:117
+msgid "<li><span class=\"pagi_dots\">...</span></li>"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:27
+msgid "Add New"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:65 inc/class-ova-custom-post-type.php:66
+msgid "Add New Category Team"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:26
+msgid "Add New Team"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:70
+msgid "Add or remove items"
+msgstr ""
+
+#: admin/class-ova-metabox.php:101
+msgid "Add Social"
+msgstr ""
+
+#: elementor/widgets/ova_team_slider.php:184
+#: elementor/widgets/ova_team_slider_2.php:234
+msgid "Additional Options"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:51 elementor/widgets/ova_team_slider.php:53
+#: elementor/widgets/ova_team_slider_2.php:53
+msgid "All categories"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:61
+msgid "All Category Team"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:25
+msgid "All Teams"
+msgstr ""
+
+#: inc/class-customize.php:25
+msgid "Archive"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:117 elementor/widgets/ova_team_slider.php:106
+#: elementor/widgets/ova_team_slider_2.php:106
+msgid "Ascending"
+msgstr ""
+
+#: elementor/widgets/ova_team_slider.php:251
+#: elementor/widgets/ova_team_slider_2.php:300
+msgid "Autoplay"
+msgstr ""
+
+#: elementor/widgets/ova_team_slider.php:265
+#: elementor/widgets/ova_team_slider_2.php:314
+msgid "Autoplay Speed"
+msgstr ""
+
+#: admin/class-ova-metabox.php:35
+msgid "Avatar"
+msgstr ""
+
+#: inc/class-customize.php:118 inc/class-customize.php:317
+msgid "Background Banner"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:60
+msgid "Categories"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:64 elementor/widgets/ova_team_slider.php:66
+#: elementor/widgets/ova_team_slider_2.php:66
+msgid "Category"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:71
+msgid "Choose from the most used"
+msgstr ""
+
+#: admin/class-ova-metabox.php:90
+msgid "Class Icon Background"
+msgstr ""
+
+#: admin/class-ova-metabox.php:109
+msgid "Class icon social"
+msgstr ""
+
+#: inc/class-ova-get-data.php:48
+msgid "Comment: "
+msgstr ""
+
+#: elementor/widgets/ova_team.php:40 elementor/widgets/ova_team_slider.php:42
+#: elementor/widgets/ova_team_slider_2.php:42
+#: elementor/widgets/ova_form_mail.php:40
+msgid "Content"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:105 elementor/widgets/ova_team_slider.php:94
+#: elementor/widgets/ova_team_slider_2.php:94
+msgid "Custom Order"
+msgstr ""
+
+#: elementor/widgets/ova_team_slider.php:91
+#: elementor/widgets/ova_team_slider_2.php:91
+msgid "Date"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:118 elementor/widgets/ova_team_slider.php:107
+#: elementor/widgets/ova_team_slider_2.php:107
+msgid "Descending"
+msgstr ""
+
+#: inc/class-customize.php:304
+msgid "Detail"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:67
+msgid "Edit Category Team"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:29
+msgid "Edit Team"
+msgstr ""
+
+#: admin/class-ova-metabox.php:66 templates/elementor/ova_form_mail.php:17
+#: templates/elementor/ova_form_mail.php:17
+msgid "Email"
+msgstr ""
+
+#: templates/single-team.php:64
+msgid "Email:"
+msgstr ""
+
+#: inc/class-ova-get-data.php:47
+msgid "Email: "
+msgstr ""
+
+#: elementor/widgets/ova_form_mail.php:80
+msgid "Error Page"
+msgstr ""
+
+#: admin/class-ova-metabox.php:78
+msgid "Excerpt 1"
+msgstr ""
+
+#: admin/class-ova-metabox.php:84
+msgid "Excerpt 2"
+msgstr ""
+
+#: admin/class-ova-metabox.php:60
+msgid "Experience"
+msgstr ""
+
+#: templates/single-team.php:56
+msgid "Experience:"
+msgstr ""
+
+#: admin/class-ova-metabox.php:54
+msgid "Expertise"
+msgstr ""
+
+#: templates/single-team.php:47
+msgid "Expertise:"
+msgstr ""
+
+#: templates/elementor/ova_form_mail.php:12
+#: templates/elementor/ova_form_mail.php:16
+#: templates/elementor/ova_form_mail.php:21
+#: templates/elementor/ova_form_mail.php:29
+msgid "field is required"
+msgstr ""
+
+#: inc/class-customize.php:150 inc/class-customize.php:349
+msgid "Footer"
+msgstr ""
+
+#: inc/class-customize.php:133 inc/class-customize.php:332
+msgid "Header"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:129 elementor/widgets/ova_team.php:156
+#: elementor/widgets/ova_team.php:183 elementor/widgets/ova_team.php:195
+#: elementor/widgets/ova_team.php:207 elementor/widgets/ova_team.php:219
+#: elementor/widgets/ova_team_slider.php:118
+#: elementor/widgets/ova_team_slider.php:145
+#: elementor/widgets/ova_team_slider.php:172
+#: elementor/widgets/ova_team_slider_2.php:118
+#: elementor/widgets/ova_team_slider_2.php:145
+#: elementor/widgets/ova_team_slider_2.php:172
+#: elementor/widgets/ova_team_slider_2.php:184
+#: elementor/widgets/ova_team_slider_2.php:196
+#: elementor/widgets/ova_team_slider_2.php:208
+msgid "Hide"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://themeforest.net/user/ovatheme"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://themeforest.net/user/ovatheme/portfolio"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:102 elementor/widgets/ova_team_slider.php:90
+#: elementor/widgets/ova_team_slider_2.php:90
+msgid "ID"
+msgstr ""
+
+#: elementor/widgets/ova_form_mail.php:82
+msgid "If Sending an Email is failed, it will redirect to this page"
+msgstr ""
+
+#: elementor/widgets/ova_form_mail.php:72
+msgid "If Sending an Email is success, it will redirect to this page"
+msgstr ""
+
+#: elementor/widgets/ova_team_slider.php:237
+#: elementor/widgets/ova_team_slider_2.php:286
+msgid "Infinite Loop"
+msgstr ""
+
+#: admin/class-ova-metabox.php:137
+msgid "Insert Number"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:22
+msgid "Item Archives"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:23
+msgid "Item Attributes"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:76
+msgid "Items list"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:77
+msgid "Items list navigation"
+msgstr ""
+
+#: admin/class-ova-metabox.php:48
+msgid "Job"
+msgstr ""
+
+#: inc/class-customize.php:98
+msgid "Layout"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:138 elementor/widgets/ova_team_slider.php:127
+#: elementor/widgets/ova_team_slider_2.php:127
+msgid "Link of Avata"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:165 elementor/widgets/ova_team_slider.php:154
+#: elementor/widgets/ova_team_slider_2.php:154
+msgid "Link of Name"
+msgstr ""
+
+#: admin/class-ova-metabox.php:116
+msgid "Link social"
+msgstr ""
+
+#: admin/class-ova-metabox.php:98
+msgid "List Social"
+msgstr ""
+
+#: inc/class-ova-get-data.php:39
+msgid "Mail to our team"
+msgstr ""
+
+#: templates/elementor/ova_team_slider.php:87
+#: templates/elementor/ova_team_slider.php:90
+msgid "Media"
+msgstr ""
+
+#: templates/elementor/ova_form_mail.php:13
+msgid "Name"
+msgstr ""
+
+#: inc/class-ova-get-data.php:46
+msgid "Name: "
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:28
+msgid "New Item"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:64
+msgid "New Item Name"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:141 elementor/widgets/ova_team.php:168
+#: elementor/widgets/ova_team.php:231 elementor/widgets/ova_team_slider.php:130
+#: elementor/widgets/ova_team_slider.php:157
+#: elementor/widgets/ova_team_slider.php:227
+#: elementor/widgets/ova_team_slider.php:242
+#: elementor/widgets/ova_team_slider.php:256
+#: elementor/widgets/ova_team_slider.php:293
+#: elementor/widgets/ova_team_slider_2.php:130
+#: elementor/widgets/ova_team_slider_2.php:157
+#: elementor/widgets/ova_team_slider_2.php:220
+#: elementor/widgets/ova_team_slider_2.php:276
+#: elementor/widgets/ova_team_slider_2.php:291
+#: elementor/widgets/ova_team_slider_2.php:305
+#: elementor/widgets/ova_team_slider_2.php:342
+msgid "No"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:75
+msgid "No items"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:74
+msgid "Not Found"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:33
+msgid "Not found"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:34
+msgid "Not found in Trash"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:84
+msgid "Number Of Column"
+msgstr ""
+
+#: elementor/widgets/ova_team_slider.php:201
+#: elementor/widgets/ova_team_slider.php:203
+#: elementor/widgets/ova_team_slider_2.php:251
+#: elementor/widgets/ova_team_slider_2.php:253
+msgid "Number of Items"
+msgstr ""
+
+#: inc/class-customize.php:78 elementor/widgets/ova_team.php:113
+#: elementor/widgets/ova_team_slider.php:102
+#: elementor/widgets/ova_team_slider_2.php:102
+msgid "Order"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:98 elementor/widgets/ova_team_slider.php:86
+#: elementor/widgets/ova_team_slider_2.php:86
+msgid "OrderBy"
+msgstr ""
+
+#: inc/class-customize.php:55
+msgid "Orderby"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:20
+msgid "Our Team"
+msgstr ""
+
+#: elementor/widgets/ova_team_slider.php:20
+msgid "Our Team Slide"
+msgstr ""
+
+#: elementor/widgets/ova_team_slider_2.php:20
+msgid "Our Team Slide 2"
+msgstr ""
+
+#: elementor/widgets/ova_form_mail.php:19
+msgid "Ova Contact Form"
+msgstr ""
+
+#. Author of the plugin
+msgid "Ovatheme"
+msgstr ""
+
+#. Name of the plugin
+#: elementor/class-ova-register-elementor.php:40
+msgid "Ovatheme Team"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:62
+msgid "Parent Item"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:24 inc/class-ova-custom-post-type.php:63
+msgid "Parent Item:"
+msgstr ""
+
+#: elementor/widgets/ova_team_slider.php:222
+#: elementor/widgets/ova_team_slider_2.php:271
+msgid "Pause on Hover"
+msgstr ""
+
+#: admin/class-ova-metabox.php:72
+msgid "Phone"
+msgstr ""
+
+#: templates/single-team.php:74
+msgid "Phone:"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:72
+msgid "Popular Items"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:37
+msgid "Post Type Description"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:58
+msgctxt "Post Type General Name"
+msgid "Category Team"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:18
+msgctxt "Post Type General Name"
+msgid "Teams"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:59
+msgctxt "Post Type Singular Name"
+msgid "Category Team"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:19
+msgctxt "Post Type Singular Name"
+msgid "Team"
+msgstr ""
+
+#: inc/class-customize.php:39
+msgid "Posts per page"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:104 elementor/widgets/ova_team_slider.php:93
+#: elementor/widgets/ova_team_slider_2.php:93
+msgid "Random"
+msgstr ""
+
+#: admin/class-ova-metabox.php:102
+msgid "Remove"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:32
+msgid "Search Item"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:73
+msgid "Search Items"
+msgstr ""
+
+#: inc/class-ova-get-data.php:62
+msgid "Send Mail To Our Team"
+msgstr ""
+
+#: templates/elementor/ova_form_mail.php:34
+msgid "Send Message"
+msgstr ""
+
+#: elementor/widgets/ova_form_mail.php:62
+msgid "Send to Email Address"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:69
+msgid "Separate items with commas"
+msgstr ""
+
+#: elementor/widgets/ova_team_slider.php:214
+#: elementor/widgets/ova_team_slider_2.php:263
+msgid "Set how many slides are scrolled per swipe."
+msgstr ""
+
+#: elementor/widgets/ova_team.php:128 elementor/widgets/ova_team.php:155
+#: elementor/widgets/ova_team.php:182 elementor/widgets/ova_team.php:194
+#: elementor/widgets/ova_team.php:206 elementor/widgets/ova_team.php:218
+#: elementor/widgets/ova_team_slider.php:117
+#: elementor/widgets/ova_team_slider.php:144
+#: elementor/widgets/ova_team_slider.php:171
+#: elementor/widgets/ova_team_slider_2.php:117
+#: elementor/widgets/ova_team_slider_2.php:144
+#: elementor/widgets/ova_team_slider_2.php:171
+#: elementor/widgets/ova_team_slider_2.php:183
+#: elementor/widgets/ova_team_slider_2.php:195
+#: elementor/widgets/ova_team_slider_2.php:207
+msgid "Show"
+msgstr ""
+
+#: inc/class-customize.php:167 inc/class-customize.php:366
+#: elementor/widgets/ova_team.php:126 elementor/widgets/ova_team_slider.php:115
+#: elementor/widgets/ova_team_slider_2.php:115
+msgid "Show Avata"
+msgstr ""
+
+#: elementor/widgets/ova_team_slider.php:288
+#: elementor/widgets/ova_team_slider_2.php:337
+msgid "Show Dots"
+msgstr ""
+
+#: inc/class-customize.php:247 inc/class-customize.php:446
+#: elementor/widgets/ova_team.php:192
+#: elementor/widgets/ova_team_slider_2.php:181
+msgid "Show Email"
+msgstr ""
+
+#: inc/class-customize.php:494
+msgid "Show Excerpt 1"
+msgstr ""
+
+#: inc/class-customize.php:510
+msgid "Show Excerpt 2"
+msgstr ""
+
+#: inc/class-customize.php:430
+msgid "Show Experience"
+msgstr ""
+
+#: inc/class-customize.php:414
+msgid "Show Expertise"
+msgstr ""
+
+#: inc/class-customize.php:542
+msgid "Show Icon Background"
+msgstr ""
+
+#: inc/class-customize.php:231 inc/class-customize.php:398
+#: elementor/widgets/ova_team.php:180 elementor/widgets/ova_team_slider.php:169
+#: elementor/widgets/ova_team_slider_2.php:169
+msgid "Show Job"
+msgstr ""
+
+#: inc/class-customize.php:183
+msgid "Show Link of Avata"
+msgstr ""
+
+#: inc/class-customize.php:215
+msgid "Show Link of Name"
+msgstr ""
+
+#: inc/class-customize.php:199 inc/class-customize.php:382
+#: elementor/widgets/ova_team.php:153 elementor/widgets/ova_team_slider.php:142
+#: elementor/widgets/ova_team_slider_2.php:142
+msgid "Show Name"
+msgstr ""
+
+#: inc/class-customize.php:295
+msgid "Show Pagination"
+msgstr ""
+
+#: inc/class-customize.php:263 inc/class-customize.php:462
+#: elementor/widgets/ova_team.php:204
+#: elementor/widgets/ova_team_slider_2.php:193
+msgid "Show Phone"
+msgstr ""
+
+#: inc/class-customize.php:526
+msgid "Show Signature"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:216
+#: elementor/widgets/ova_team_slider_2.php:205
+msgid "Show Social"
+msgstr ""
+
+#: inc/class-customize.php:279 inc/class-customize.php:478
+msgid "Show Socials"
+msgstr ""
+
+#: admin/class-ova-metabox.php:122
+msgid "Signature"
+msgstr ""
+
+#: elementor/widgets/ova_team_slider.php:212
+#: elementor/widgets/ova_team_slider_2.php:261
+msgid "Slides to Scroll"
+msgstr ""
+
+#: elementor/widgets/ova_team_slider.php:279
+#: elementor/widgets/ova_team_slider_2.php:328
+msgid "Smart Speed"
+msgstr ""
+
+#: admin/class-ova-metabox.php:100
+msgid "Social"
+msgstr ""
+
+#: admin/class-ova-metabox.php:135
+msgid "Sort Order"
+msgstr ""
+
+#: elementor/widgets/ova_team_slider.php:191
+#: elementor/widgets/ova_team_slider_2.php:241
+msgid "Space between 2 items"
+msgstr ""
+
+#: templates/elementor/ova_form_mail.php:22
+msgid "Subject"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:228
+#: elementor/widgets/ova_team_slider_2.php:217
+msgid "Target blank"
+msgstr ""
+
+#. Description of the plugin
+#: inc/class-customize.php:20 inc/class-ova-custom-post-type.php:21
+msgid "Team"
+msgstr ""
+
+#: admin/class-ova-metabox.php:26
+msgid "Team settings"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:90
+msgctxt "Team Slug"
+msgid "cat_team"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:20
+msgid "Teams"
+msgstr ""
+
+#: elementor/widgets/ova_form_mail.php:70
+msgid "Thank Page"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:103 elementor/widgets/ova_team_slider.php:92
+#: elementor/widgets/ova_team_slider_2.php:92
+msgid "Title"
+msgstr ""
+
+#: elementor/widgets/ova_team.php:75 elementor/widgets/ova_team_slider.php:77
+#: elementor/widgets/ova_team_slider_2.php:77
+msgid "Total"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:49
+msgctxt "URL slug"
+msgid "team"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:30 inc/class-ova-custom-post-type.php:68
+msgid "View Item"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:31
+msgid "View Items"
+msgstr ""
+
+#: templates/elementor/ova_form_mail.php:30
+msgid "Write your message..."
+msgstr ""
+
+#: elementor/widgets/ova_team.php:140 elementor/widgets/ova_team.php:167
+#: elementor/widgets/ova_team.php:230 elementor/widgets/ova_team_slider.php:129
+#: elementor/widgets/ova_team_slider.php:156
+#: elementor/widgets/ova_team_slider.php:226
+#: elementor/widgets/ova_team_slider.php:241
+#: elementor/widgets/ova_team_slider.php:255
+#: elementor/widgets/ova_team_slider.php:292
+#: elementor/widgets/ova_team_slider_2.php:129
+#: elementor/widgets/ova_team_slider_2.php:156
+#: elementor/widgets/ova_team_slider_2.php:219
+#: elementor/widgets/ova_team_slider_2.php:275
+#: elementor/widgets/ova_team_slider_2.php:290
+#: elementor/widgets/ova_team_slider_2.php:304
+#: elementor/widgets/ova_team_slider_2.php:341
+msgid "Yes"
+msgstr ""

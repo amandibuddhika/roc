@@ -1,0 +1,658 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ovatheme Directory\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-10-15 03:43+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.11; wp-6.6.2\n"
+"X-Domain: ova-dir"
+
+#: inc/class-customize.php:174
+msgid "1 column"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:73
+msgid "1 Columns"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:74
+msgid "2 Columns"
+msgstr ""
+
+#: inc/class-customize.php:175
+msgid "2 columns"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:75
+msgid "3 Columns"
+msgstr ""
+
+#: inc/class-customize.php:176
+msgid "3 columns"
+msgstr ""
+
+#: admin/class-ova-metabox.php:37
+msgid "Add Contact"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:30
+msgid "Add New"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:70 inc/class-ova-custom-post-type.php:71
+msgid "Add New Category"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:29
+msgid "Add New Directory"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:114
+#: inc/class-ova-custom-post-type.php:115
+msgid "Add New Tag"
+msgstr ""
+
+#: admin/class-ova-metabox.php:68
+msgid "Add Opening Hours"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:75 inc/class-ova-custom-post-type.php:119
+msgid "Add or remove items"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:44
+#: templates/elementor/ova_dir_archive.php:51
+msgid "All"
+msgstr ""
+
+#: elementor/widgets/ova_dir_category.php:46
+msgid "All Categories"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:66
+msgid "All Category Directory"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:28
+msgid "All Directories"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:110
+msgid "All Tag Directory"
+msgstr ""
+
+#: inc/class-customize.php:95
+msgid "Archive"
+msgstr ""
+
+#: inc/class-customize.php:52
+msgid "Archive Zoom"
+msgstr ""
+
+#: inc/class-customize.php:154 elementor/widgets/ova_dir_archive.php:113
+msgid "Ascending"
+msgstr ""
+
+#: elementor/widgets/ova_dir_category.php:85
+#: elementor/widgets/ova_dir_category.php:147
+#: elementor/widgets/ova_dir_category.php:179
+#: elementor/widgets/ova_dir_archive.php:314
+#: elementor/widgets/ova_dir_archive.php:523
+msgid "Background"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:65
+msgid "Categories"
+msgstr ""
+
+#: elementor/widgets/ova_dir_category.php:100
+#: elementor/widgets/ova_dir_archive.php:83
+msgid "Category"
+msgstr ""
+
+#: templates/elementor/ova_dir_category.php:47
+msgid "Category Dropdown"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:137
+msgid "Category Not In"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:76 inc/class-ova-custom-post-type.php:120
+msgid "Choose from the most used"
+msgstr ""
+
+#: admin/class-ova-metabox.php:44
+msgid "Class Icon"
+msgstr ""
+
+#: admin/class-ova-metabox.php:87
+msgid "Closing hours"
+msgstr ""
+
+#: elementor/widgets/ova_dir_category.php:74
+#: elementor/widgets/ova_dir_category.php:135
+#: elementor/widgets/ova_dir_category.php:167
+#: elementor/widgets/ova_dir_archive.php:354
+#: elementor/widgets/ova_dir_archive.php:418
+#: elementor/widgets/ova_dir_archive.php:457
+#: elementor/widgets/ova_dir_archive.php:477
+#: elementor/widgets/ova_dir_archive.php:563
+#: elementor/widgets/ova_dir_archive.php:627
+#: elementor/widgets/ova_dir_archive.php:666
+#: elementor/widgets/ova_dir_archive.php:686
+msgid "Color"
+msgstr ""
+
+#: admin/class-ova-metabox.php:36 templates/single.php:54
+msgid "Contact"
+msgstr ""
+
+#: elementor/widgets/ova_dir_category.php:36
+msgid "Content"
+msgstr ""
+
+#: inc/class-customize.php:134 elementor/widgets/ova_dir_archive.php:127
+msgid "Date"
+msgstr ""
+
+#: admin/class-ova-metabox.php:75
+msgid "Day of the week"
+msgstr ""
+
+#: inc/class-customize.php:155 elementor/widgets/ova_dir_archive.php:114
+msgid "Descending"
+msgstr ""
+
+#: inc/class-customize.php:366
+msgid "Detail"
+msgstr ""
+
+#. Description of the plugin
+#: inc/class-customize.php:20 inc/class-ova-custom-post-type.php:23
+#: inc/class-ova-custom-post-type.php:24
+#: elementor/widgets/ova_dir_archive.php:59
+msgid "Directory"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:15
+msgid "Directory Archive"
+msgstr ""
+
+#: elementor/widgets/ova_dir_category.php:15
+msgid "Directory Category"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:96
+msgctxt "Directory Category Slug"
+msgid "cat_dir"
+msgstr ""
+
+#: admin/class-ova-metabox.php:24
+msgid "Directory settings"
+msgstr ""
+
+#: inc/class-ova-register-sidebar.php:19
+msgid "Directory Sidebar "
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:140
+msgctxt "Directory Tag Slug"
+msgid "tag_dir"
+msgstr ""
+
+#: elementor/widgets/ova_dir_category.php:44
+msgid "Directory Title"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:72
+msgid "Edit Category"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:32
+msgid "Edit Directory"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:116
+msgid "Edit Tag"
+msgstr ""
+
+#: admin/class-ova-metabox.php:120
+msgid "Enter a location"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:139
+msgid ""
+"Enter the directory category IDs. IDs are separated by \"|\". Ex: 1|2|3."
+msgstr ""
+
+#: inc/class-customize.php:228 inc/class-customize.php:418
+msgid "Footer"
+msgstr ""
+
+#: templates/single.php:108
+msgid "Gallery"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:263
+msgid "General"
+msgstr ""
+
+#: inc/class-customize.php:25 admin/class-ova-metabox.php:102
+msgid "Google Map"
+msgstr ""
+
+#: inc/class-customize.php:37
+msgid "Google Map Api Key"
+msgstr ""
+
+#: inc/class-customize.php:211 inc/class-customize.php:401
+msgid "Header"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:149
+#: elementor/widgets/ova_dir_archive.php:161
+#: elementor/widgets/ova_dir_archive.php:173
+#: elementor/widgets/ova_dir_archive.php:200
+#: elementor/widgets/ova_dir_archive.php:227
+#: elementor/widgets/ova_dir_archive.php:239
+#: elementor/widgets/ova_dir_archive.php:251
+msgid "Hide"
+msgstr ""
+
+#: elementor/widgets/ova_dir_category.php:160
+msgid "Hover"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://themeforest.net/user/ovatheme"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://themeforest.net/user/ovatheme/portfolio"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:386
+#: elementor/widgets/ova_dir_archive.php:595
+msgid "Icon"
+msgstr ""
+
+#: inc/class-customize.php:132 elementor/widgets/ova_dir_archive.php:126
+msgid "ID"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:574
+msgid "Info"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:25
+msgid "Item Archives"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:26
+msgid "Item Attributes"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:286
+msgid "Items"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:81 inc/class-ova-custom-post-type.php:125
+msgid "Items list"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:82 inc/class-ova-custom-post-type.php:126
+msgid "Items list navigation"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:495
+msgid "Items Map"
+msgstr ""
+
+#: admin/class-ova-metabox.php:50
+msgid "Label"
+msgstr ""
+
+#: inc/class-customize.php:77
+msgid "Latitude"
+msgstr ""
+
+#: inc/class-customize.php:169
+msgid "Layout"
+msgstr ""
+
+#: inc/class-customize.php:195 inc/class-customize.php:385
+msgid "Left Sidebar"
+msgstr ""
+
+#: admin/class-ova-metabox.php:56 elementor/widgets/ova_dir_archive.php:470
+#: elementor/widgets/ova_dir_archive.php:679
+msgid "Link"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:182
+msgid "Link of Thumbnail"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:209
+msgid "Link of Title"
+msgstr ""
+
+#: inc/class-customize.php:89
+msgid "Longitude "
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:271
+#: elementor/widgets/ova_dir_archive.php:334
+#: elementor/widgets/ova_dir_archive.php:374
+#: elementor/widgets/ova_dir_archive.php:543
+#: elementor/widgets/ova_dir_archive.php:583
+msgid "Margin"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:31
+msgid "New Item"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:69 inc/class-ova-custom-post-type.php:113
+msgid "New Item Name"
+msgstr ""
+
+#: inc/class-ova-get-data.php:367
+msgid "Next Page"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:185
+#: elementor/widgets/ova_dir_archive.php:212
+msgid "No"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:80 inc/class-ova-custom-post-type.php:124
+msgid "No items"
+msgstr ""
+
+#: inc/class-customize.php:197 inc/class-customize.php:387
+msgid "No Sidebar"
+msgstr ""
+
+#: elementor/widgets/ova_dir_category.php:128
+#: elementor/widgets/ova_dir_archive.php:450
+#: elementor/widgets/ova_dir_archive.php:659
+msgid "Normal"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:79 inc/class-ova-custom-post-type.php:123
+msgid "Not Found"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:36
+msgid "Not found"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:37
+msgid "Not found in Trash"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:69
+msgid "Number Of Columns"
+msgstr ""
+
+#: admin/class-ova-metabox.php:67 admin/class-ova-metabox.php:81
+#: templates/single.php:86
+msgid "Opening hours"
+msgstr ""
+
+#: inc/class-customize.php:149 elementor/widgets/ova_dir_archive.php:109
+msgid "Order"
+msgstr ""
+
+#: inc/class-customize.php:125 elementor/widgets/ova_dir_archive.php:122
+msgid "Order By"
+msgstr ""
+
+#. Author of the plugin
+msgid "Ovatheme"
+msgstr ""
+
+#. Name of the plugin
+#: elementor/class-ova-register-elementor.php:55
+msgid "Ovatheme Directory"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:294
+#: elementor/widgets/ova_dir_archive.php:503
+msgid "Padding"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:67 inc/class-ova-custom-post-type.php:111
+msgid "Parent Item"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:27 inc/class-ova-custom-post-type.php:68
+#: inc/class-ova-custom-post-type.php:112
+msgid "Parent Item:"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:77 inc/class-ova-custom-post-type.php:121
+msgid "Popular Items"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:40
+msgid "Post Type Description"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:21
+msgctxt "Post Type General Name"
+msgid "Directories"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:63
+msgctxt "Post Type General Name"
+msgid "Directory Categories"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:107
+msgctxt "Post Type General Name"
+msgid "Directory Tags"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:64
+msgctxt "Post Type Singular Name"
+msgid "Category Directory"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:22
+msgctxt "Post Type Singular Name"
+msgid "Directory"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:108
+msgctxt "Post Type Singular Name"
+msgid "Tag Directory"
+msgstr ""
+
+#: inc/class-customize.php:109
+msgid "Posts per page"
+msgstr ""
+
+#: inc/class-ova-get-data.php:327
+msgid "Previous Page"
+msgstr ""
+
+#: inc/class-customize.php:131
+msgid "Published Date"
+msgstr ""
+
+#: inc/class-customize.php:135 elementor/widgets/ova_dir_archive.php:129
+msgid "Random"
+msgstr ""
+
+#: admin/class-ova-metabox.php:38
+msgid "Remove Contact"
+msgstr ""
+
+#: admin/class-ova-metabox.php:69
+msgid "Remove Opening Hours"
+msgstr ""
+
+#: inc/class-customize.php:196 inc/class-customize.php:386
+msgid "Right Sidebar"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:35
+msgid "Search Item"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:78 inc/class-ova-custom-post-type.php:122
+msgid "Search Items"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:74 inc/class-ova-custom-post-type.php:118
+msgid "Separate items with commas"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:148
+#: elementor/widgets/ova_dir_archive.php:160
+#: elementor/widgets/ova_dir_archive.php:172
+#: elementor/widgets/ova_dir_archive.php:199
+#: elementor/widgets/ova_dir_archive.php:226
+#: elementor/widgets/ova_dir_archive.php:238
+#: elementor/widgets/ova_dir_archive.php:250
+msgid "Show"
+msgstr ""
+
+#: inc/class-customize.php:341 inc/class-customize.php:531
+#: elementor/widgets/ova_dir_archive.php:236
+msgid "Show Category"
+msgstr ""
+
+#: inc/class-customize.php:563
+msgid "Show Comments"
+msgstr ""
+
+#: inc/class-customize.php:451
+msgid "Show Contact Info"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:146
+msgid "Show Filter"
+msgstr ""
+
+#: inc/class-customize.php:515
+msgid "Show Gallery"
+msgstr ""
+
+#: inc/class-customize.php:435
+msgid "Show Image"
+msgstr ""
+
+#: inc/class-customize.php:277
+msgid "Show Link of Image"
+msgstr ""
+
+#: inc/class-customize.php:309
+msgid "Show Link of Title"
+msgstr ""
+
+#: inc/class-customize.php:325 elementor/widgets/ova_dir_archive.php:224
+msgid "Show Location"
+msgstr ""
+
+#: inc/class-customize.php:245 inc/class-customize.php:483
+#: elementor/widgets/ova_dir_archive.php:158
+msgid "Show Map"
+msgstr ""
+
+#: inc/class-customize.php:499
+msgid "Show Opening Hours"
+msgstr ""
+
+#: inc/class-customize.php:357 elementor/widgets/ova_dir_archive.php:248
+msgid "Show Pagination"
+msgstr ""
+
+#: inc/class-customize.php:467
+msgid "Show Socials"
+msgstr ""
+
+#: inc/class-customize.php:547
+msgid "Show Tag"
+msgstr ""
+
+#: inc/class-customize.php:261 elementor/widgets/ova_dir_archive.php:170
+msgid "Show Thumbnail"
+msgstr ""
+
+#: inc/class-customize.php:293 elementor/widgets/ova_dir_archive.php:197
+msgid "Show Title"
+msgstr ""
+
+#: inc/class-customize.php:190 inc/class-customize.php:380
+msgid "Sidebar"
+msgstr ""
+
+#: inc/class-customize.php:64
+msgid "Single Zoom"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:395
+#: elementor/widgets/ova_dir_archive.php:604
+msgid "Size"
+msgstr ""
+
+#: inc/class-customize.php:130
+msgid "Sort Order"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:109
+msgid "Tags"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:429
+#: elementor/widgets/ova_dir_archive.php:638
+msgid "Text"
+msgstr ""
+
+#: inc/class-customize.php:133 elementor/widgets/ova_dir_category.php:58
+#: elementor/widgets/ova_dir_archive.php:128
+#: elementor/widgets/ova_dir_archive.php:325
+#: elementor/widgets/ova_dir_archive.php:365
+#: elementor/widgets/ova_dir_archive.php:534
+msgid "Title"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:95
+msgid "Total"
+msgstr ""
+
+#: elementor/widgets/ova_dir_category.php:47
+msgid "Type your title here"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:54
+msgctxt "URL slug"
+msgid "ova_dir"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:33 inc/class-ova-custom-post-type.php:73
+#: inc/class-ova-custom-post-type.php:117
+msgid "View Item"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:34
+msgid "View Items"
+msgstr ""
+
+#: elementor/widgets/ova_dir_archive.php:184
+#: elementor/widgets/ova_dir_archive.php:211
+msgid "Yes"
+msgstr ""

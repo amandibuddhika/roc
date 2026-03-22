@@ -1,0 +1,469 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ovatheme Service\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-10-14 04:20+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.11; wp-6.6.2\n"
+"X-Domain: ova-sev"
+
+#: inc/class-ova-get-data.php:47
+msgid "- In"
+msgstr ""
+
+#: elementor/widgets/ova_sev_list_file.php:60
+msgid "1 Column"
+msgstr ""
+
+#: elementor/widgets/ova_sev_list_file.php:61
+msgid "2 Column"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:86
+msgid "2 Columns"
+msgstr ""
+
+#: inc/class-customize.php:103
+msgid "2 columns"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:87
+msgid "3 Columns"
+msgstr ""
+
+#: inc/class-customize.php:104
+msgid "3 columns"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:88
+msgid "4 Columns"
+msgstr ""
+
+#: inc/class-customize.php:105
+msgid "4 columns"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:27 inc/class-ova-custom-post-type.php:67
+msgid "Add New"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:66
+msgid "Add New Category"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:26
+msgid "Add New Service"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:71
+msgid "Add or remove items"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:49
+msgid "All categories"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:62
+msgid "All Category Service"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:25 templates/single-sev.php:93
+msgid "All Services"
+msgstr ""
+
+#: inc/class-customize.php:25
+msgid "Archive"
+msgstr ""
+
+#: inc/class-customize.php:83 elementor/widgets/ova_archive_sev.php:115
+msgid "Ascending"
+msgstr ""
+
+#: inc/class-customize.php:133
+msgid "Background banner"
+msgstr ""
+
+#: inc/class-customize.php:300
+msgid "Background Single Service"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:61
+msgid "Categories"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:62
+msgid "Category"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:72
+msgid "Choose from the most used"
+msgstr ""
+
+#: admin/class-ova-metabox.php:69
+msgid "Class Icon"
+msgstr ""
+
+#: admin/class-ova-metabox.php:75
+msgid "Class Icon Hover"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:195
+msgid "Color"
+msgstr ""
+
+#: elementor/widgets/ova_sev_list_file.php:40
+#: elementor/widgets/ova_archive_sev.php:38
+msgid "Content"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:103
+msgid "Custom Order"
+msgstr ""
+
+#: inc/class-customize.php:63 elementor/widgets/ova_archive_sev.php:102
+msgid "Date"
+msgstr ""
+
+#: inc/class-customize.php:84
+msgid "Descending"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:116
+msgid "Descending "
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:68
+msgid "Edit Category"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:29
+msgid "Edit Service"
+msgstr ""
+
+#: admin/class-ova-metabox.php:36
+msgid "File in Sidebar"
+msgstr ""
+
+#: inc/class-customize.php:165 inc/class-customize.php:332
+msgid "Footer"
+msgstr ""
+
+#: inc/class-customize.php:148 inc/class-customize.php:315
+msgid "Header"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:127
+#: elementor/widgets/ova_archive_sev.php:139
+#: elementor/widgets/ova_archive_sev.php:151
+#: elementor/widgets/ova_archive_sev.php:163
+#: elementor/widgets/ova_archive_sev.php:175
+msgid "Hide"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://themeforest.net/user/ovatheme"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://themeforest.net/user/ovatheme/portfolio"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:187
+msgid "Icon"
+msgstr ""
+
+#: inc/class-customize.php:61 elementor/widgets/ova_archive_sev.php:100
+msgid "ID"
+msgstr ""
+
+#: elementor/widgets/ova_sev_list_file.php:48
+msgid "Id Service"
+msgstr ""
+
+#: admin/class-ova-metabox.php:43
+msgid "Image"
+msgstr ""
+
+#: admin/class-ova-metabox.php:83
+msgid "Insert Number"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:22
+msgid "Item Archives"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:23
+msgid "Item Attributes"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:77
+msgid "Items list"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:78
+msgid "Items list navigation"
+msgstr ""
+
+#: templates/single-sev.php:147 templates/elementor/ova_sev_list_file.php:44
+msgid "kb"
+msgstr ""
+
+#: inc/class-customize.php:98
+msgid "Layout"
+msgstr ""
+
+#: inc/class-customize.php:118
+msgid "Link All Service"
+msgstr ""
+
+#: admin/class-ova-metabox.php:56
+msgid "Link Image"
+msgstr ""
+
+#: admin/class-ova-metabox.php:63
+msgid "List File Attachment"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:206
+msgid "Margin"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:28
+msgid "New Item"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:65
+msgid "New Item Name"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:56
+msgid "No content Category found"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:76
+msgid "No items"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:75
+msgid "Not Found"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:33
+msgid "Not found"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:34
+msgid "Not found in Trash"
+msgstr ""
+
+#: elementor/widgets/ova_sev_list_file.php:56
+msgid "Number Column"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:82
+msgid "Number Of Columns"
+msgstr ""
+
+#: inc/class-customize.php:78 elementor/widgets/ova_archive_sev.php:111
+msgid "Order"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:96
+msgid "OrderBy"
+msgstr ""
+
+#: inc/class-customize.php:55
+msgid "Orderby"
+msgstr ""
+
+#. Author of the plugin
+msgid "Ovatheme"
+msgstr ""
+
+#. Name of the plugin
+msgid "Ovatheme Service"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:63
+msgid "Parent Item"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:24 inc/class-ova-custom-post-type.php:64
+msgid "Parent Item:"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:73
+msgid "Popular Items"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:37
+msgid "Post Type Description"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:59
+msgctxt "Post Type General Name"
+msgid "Category Service"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:18
+msgctxt "Post Type General Name"
+msgid "Service"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:60
+msgctxt "Post Type Singular Name"
+msgid "Category Service"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:19
+msgctxt "Post Type Singular Name"
+msgid "Service"
+msgstr ""
+
+#: inc/class-customize.php:39
+msgid "Posts per page"
+msgstr ""
+
+#: inc/class-customize.php:64
+msgid "Random"
+msgstr ""
+
+#: templates/archive-sev.php:55 templates/elementor/ova_archive_sev.php:98
+msgid "Read More"
+msgstr ""
+
+#: elementor/widgets/ova_sev_list_file.php:20
+msgid "Resource In Service"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:32
+msgid "Search Item"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:74
+msgid "Search Items"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:70
+msgid "Separate items with commas"
+msgstr ""
+
+#. Description of the plugin
+#: inc/class-ova-custom-post-type.php:20 inc/class-ova-custom-post-type.php:21
+msgid "Service"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:18
+msgid "Service Archive"
+msgstr ""
+
+#: admin/class-ova-metabox.php:26
+msgid "Service settings"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:91
+msgctxt "Service Slug"
+msgid "cat_sev"
+msgstr ""
+
+#: templates/single-sev.php:76
+msgid "Share Article "
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:126
+#: elementor/widgets/ova_archive_sev.php:138
+#: elementor/widgets/ova_archive_sev.php:150
+#: elementor/widgets/ova_archive_sev.php:162
+#: elementor/widgets/ova_archive_sev.php:174
+msgid "Show"
+msgstr ""
+
+#: inc/class-customize.php:365
+msgid "Show Comment"
+msgstr ""
+
+#: inc/class-customize.php:246 elementor/widgets/ova_archive_sev.php:160
+msgid "Show Excerpt"
+msgstr ""
+
+#: inc/class-customize.php:413
+msgid "Show File in Sidebar"
+msgstr ""
+
+#: inc/class-customize.php:198 elementor/widgets/ova_archive_sev.php:136
+msgid "Show Gray Icon"
+msgstr ""
+
+#: inc/class-customize.php:429
+msgid "Show Image in Sidebar"
+msgstr ""
+
+#: inc/class-customize.php:230
+msgid "Show Link of Title"
+msgstr ""
+
+#: inc/class-customize.php:182 elementor/widgets/ova_archive_sev.php:124
+msgid "Show Main Icon"
+msgstr ""
+
+#: inc/class-customize.php:397
+msgid "Show Menu in Sidebar"
+msgstr ""
+
+#: inc/class-customize.php:278
+msgid "Show Pagination"
+msgstr ""
+
+#: inc/class-customize.php:262 elementor/widgets/ova_archive_sev.php:172
+msgid "Show Read More"
+msgstr ""
+
+#: inc/class-customize.php:349
+msgid "Show Share Socials"
+msgstr ""
+
+#: inc/class-customize.php:381
+msgid "Show Sidebar"
+msgstr ""
+
+#: inc/class-customize.php:214 elementor/widgets/ova_archive_sev.php:148
+msgid "Show Title"
+msgstr ""
+
+#: inc/class-customize.php:287
+msgid "Single"
+msgstr ""
+
+#: inc/class-customize.php:60 admin/class-ova-metabox.php:81
+msgid "Sort Order"
+msgstr ""
+
+#: inc/class-customize.php:62 elementor/widgets/ova_archive_sev.php:101
+msgid "Title"
+msgstr ""
+
+#: elementor/widgets/ova_archive_sev.php:73
+msgid "Total"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:49
+msgctxt "URL slug"
+msgid "ova_sev"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:30 inc/class-ova-custom-post-type.php:69
+msgid "View Item"
+msgstr ""
+
+#: inc/class-ova-custom-post-type.php:31
+msgid "View Items"
+msgstr ""

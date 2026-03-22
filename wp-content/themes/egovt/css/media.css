@@ -1,0 +1,93 @@
+/* IMPORTANT: keep everything in normal flow */
+.roc-media-wrapper {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 15px;
+}
+
+/* Tabs */
+.roc-media-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    background: #e5e5e5;
+    font-weight: 600;
+}
+
+.tab-btn.active {
+    background: #0a58ca;
+    color: #fff;
+}
+
+/* Content */
+.roc-media-content {
+    position: relative;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+/* Cards */
+.media-card {
+    border: 1px solid #ddd;
+    background: #fff;
+    padding: 10px;
+}
+
+.media-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Video fix */
+.video-card iframe {
+    width: 100%;
+    height: 250px;
+    display: block;
+}
+
+/* FIX for fixed header themes */
+body {
+    overflow-x: hidden;
+}
+
+/* FORCE content below fixed header */
+body {
+    padding-top: 120px !important;
+}
+
+/* If WordPress admin bar is visible */
+body.admin-bar {
+    padding-top: 152px !important;
+}
+.roc-media-wrapper {
+    position: relative !important;
+    top: auto !important;
+    margin-top: 40px !important;
+    clear: both;
+}
+header,
+.site-header,
+.main-header {
+    z-index: 9999;
+}
+
+.roc-media-wrapper {
+    z-index: 1;
+}

@@ -1,0 +1,68 @@
+/*
+Theme Name: Egovt
+Theme URI: https://themeforest.net/user/ovatheme/portfolio
+Version: 1.5.3
+Description: Egovt is a modernized take on an ever-popular WordPress. It has custom color options with beautiful default color schemes, a harmonious fluid grid using a mobile-first approach, and impeccable polish in every detail. Egovt will make your WordPress look beautiful everywhere. Created by <a href="https://themeforest.net/user/ovatheme">Ovatheme</a>
+Author: <a href="https://themeforest.net/user/ovatheme">Ovatheme</a>
+Author URI: <a href="https://themeforest.net/user/ovatheme/portfolio">Ovatheme</a>
+License: GNU General Public License
+License URI: license.txt
+Tags: two-columns, three-columns, left-sidebar, right-sidebar, custom-menu, editor-style, featured-images, flexible-header, full-width-template, post-formats, rtl-language-support, sticky-post, translation-ready
+Text Domain: egovt
+Domain Path: /languages/
+*/
+
+/* Executive staff images */
+/* ===== Filtered: MBM ===== */
+
+.cls-coun-mbms {
+  width: 95% !important;
+}
+
+.cls-coun-mbms h4 {
+  font-size: 15px;
+  font-weight: 900;
+  color: #551d00;
+  margin-bottom: 5px;
+}
+
+.cls-coun-mbms h6 {
+  color: #555555;
+  font-style: italic;
+  font-size: 10px;
+  margin-top: 0;
+}
+
+.cls-coun-mbms p {
+  font-size: 12px;
+}
+
+.cls-coun-mbms .cls-mbm-dtls {
+  margin-top: 4%;
+  width: auto;
+  height: auto;
+  background: #eeeeee;
+  padding: 1% 2%;
+}
+
+.cls-coun-mbms .cls-mbm-dtls-pr,
+.cls-coun-mbms .cls-mbm-dtls-pm,
+.cls-coun-mbms .cls-mbm-dtls-staff {
+  margin-top: 4%;
+  width: auto;
+  height: auto;
+  padding: 1% 0;
+}
+
+.cls-coun-mbms .cls-mbm-dtls-pr {
+  background: #ffede3;
+}
+
+.cls-coun-mbms .cls-mbm-dtls-pm {
+  background: #ffede3;
+}
+
+.cls-coun-mbms .cls-mbm-dtls-staff {
+  margin: 1% 0% 0% 0%;
+  background: #eeeeee;
+}
